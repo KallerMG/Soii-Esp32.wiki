@@ -10,8 +10,25 @@
 * Link sobre como instalar o MicroPython: https://www.dobitaobyte.com.br/como-instalar-o-firmware-micropython-no-esp32/
 * Site do MicroPython: https://micropython.org/ 
 
+## Protocolo MQTT
+   É um protocolo de mensagens leve para sensores e pequenos dispositivos móveis otimizado para redes TCP/IP não confiáveis ou de alta latência, O esquema de troca de mensagens é fundamentado no modelo Publicador-Subscritor.
+   * O protocolo leve permite a implementação em hardware de dispositivo altamente restringido e em redes de largura da banda limitada e de alta latência.
+   * Sua flexibilidade possibilita o suporte a diversos cenários de aplicativo para dispositivos e serviços de IoT.
+   ![](https://www.electronicwings.com/public/images/user_images/images/NodeMCU/NodeMCU%20Basics%20using%20ESPlorer%20IDE/NodeMCU%20MQTT%20Client/MQTT%20Broker%20nw.png)
+ ### Exemplo de código para publicar:
+```from umqtt.simple import MQTTClient
 
+def main(server="servidor"):#servidor para publicar
+    c = MQTTClient("umqtt_cliente", server) #iniciando cliente
+    c.connect() #conectando
+    c.publish(b"ola_topico", b"ola mundo") #publicando
+    c.disconnect() #desconectando
 
+if __name__ == "__main__":
+    main()```
+
+### ThingSpeak
+  
 
 
 
