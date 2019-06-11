@@ -25,10 +25,24 @@ def main(server="servidor"):#servidor para publicar
     c.disconnect() #desconectando
 
 if __name__ == "__main__":
-    main()```
+    main()
+```
+
+
+
 
 ### ThingSpeak
-  
+  O ThingSpeak ™ é um serviço de plataforma de analítica da IoT que permite agregar, visualizar e analisar fluxos de dados ao vivo na nuvem. O ThingSpeak fornece visualizações instantâneas de dados postados por seus dispositivos no ThingSpeak. Com a capacidade de executar o código MATLAB® no ThingSpeak, você pode realizar a análise e o processamento on-line dos dados conforme eles são recebidos. O ThingSpeak é frequentemente usado para prototipagem e sistemas IoT de verificação de conceito que exigem análise.
+  * Configure facilmente dispositivos para enviar dados para o ThingSpeak usando protocolos IoT populares.
+  * Visualize seus dados do sensor em tempo real.
+  * Agregar dados sob demanda de fontes de terceiros.
+  * Use o poder do MATLAB para entender seus dados de IoT.
+  * Execute sua análise da IoT automaticamente com base em agendamentos ou eventos.
+  * Prototipar e construir sistemas de IoT sem configurar servidores ou desenvolver software da web.
+### Exemplos de formas para visualizar o conteudo:
+![](https://hackster.imgix.net/uploads/attachments/417896/screen_shot_2018-02-06_at_1_49_32_pm_BnPtYdUS9G.png?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+
 
 
 
